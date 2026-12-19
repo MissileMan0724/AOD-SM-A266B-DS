@@ -22,7 +22,7 @@ jobs:
           java-version: 17
 
       - name: Build Debug APK
-        run: gradle assembleDebug --no-daemon
+        run: ls -la && gradle assembleDebug --no-daemon
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
